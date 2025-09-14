@@ -1,0 +1,548 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		AC83EE242E76CFC0002269DB /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = AC83EE0B2E76CFBD002269DB /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = AC83EE122E76CFBD002269DB;
+			remoteInfo = PomodoroTracker;
+		};
+		AC83EE2E2E76CFC0002269DB /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = AC83EE0B2E76CFBD002269DB /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = AC83EE122E76CFBD002269DB;
+			remoteInfo = PomodoroTracker;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		AC83EE132E76CFBD002269DB /* PomodoroTracker.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PomodoroTracker.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		AC83EE232E76CFC0002269DB /* PomodoroTrackerTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PomodoroTrackerTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		AC83EE2D2E76CFC0002269DB /* PomodoroTrackerUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PomodoroTrackerUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		AC83EE152E76CFBD002269DB /* PomodoroTracker */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = PomodoroTracker;
+			sourceTree = "<group>";
+		};
+		AC83EE262E76CFC0002269DB /* PomodoroTrackerTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = PomodoroTrackerTests;
+			sourceTree = "<group>";
+		};
+		AC83EE302E76CFC0002269DB /* PomodoroTrackerUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = PomodoroTrackerUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		AC83EE102E76CFBD002269DB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AC83EE202E76CFC0002269DB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AC83EE2A2E76CFC0002269DB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		AC83EE0A2E76CFBD002269DB = {
+			isa = PBXGroup;
+			children = (
+				AC83EE152E76CFBD002269DB /* PomodoroTracker */,
+				AC83EE262E76CFC0002269DB /* PomodoroTrackerTests */,
+				AC83EE302E76CFC0002269DB /* PomodoroTrackerUITests */,
+				AC83EE142E76CFBD002269DB /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		AC83EE142E76CFBD002269DB /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				AC83EE132E76CFBD002269DB /* PomodoroTracker.app */,
+				AC83EE232E76CFC0002269DB /* PomodoroTrackerTests.xctest */,
+				AC83EE2D2E76CFC0002269DB /* PomodoroTrackerUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		AC83EE122E76CFBD002269DB /* PomodoroTracker */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AC83EE372E76CFC0002269DB /* Build configuration list for PBXNativeTarget "PomodoroTracker" */;
+			buildPhases = (
+				AC83EE0F2E76CFBD002269DB /* Sources */,
+				AC83EE102E76CFBD002269DB /* Frameworks */,
+				AC83EE112E76CFBD002269DB /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				AC83EE152E76CFBD002269DB /* PomodoroTracker */,
+			);
+			name = PomodoroTracker;
+			packageProductDependencies = (
+			);
+			productName = PomodoroTracker;
+			productReference = AC83EE132E76CFBD002269DB /* PomodoroTracker.app */;
+			productType = "com.apple.product-type.application";
+		};
+		AC83EE222E76CFC0002269DB /* PomodoroTrackerTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AC83EE3A2E76CFC0002269DB /* Build configuration list for PBXNativeTarget "PomodoroTrackerTests" */;
+			buildPhases = (
+				AC83EE1F2E76CFC0002269DB /* Sources */,
+				AC83EE202E76CFC0002269DB /* Frameworks */,
+				AC83EE212E76CFC0002269DB /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				AC83EE252E76CFC0002269DB /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				AC83EE262E76CFC0002269DB /* PomodoroTrackerTests */,
+			);
+			name = PomodoroTrackerTests;
+			packageProductDependencies = (
+			);
+			productName = PomodoroTrackerTests;
+			productReference = AC83EE232E76CFC0002269DB /* PomodoroTrackerTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		AC83EE2C2E76CFC0002269DB /* PomodoroTrackerUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AC83EE3D2E76CFC0002269DB /* Build configuration list for PBXNativeTarget "PomodoroTrackerUITests" */;
+			buildPhases = (
+				AC83EE292E76CFC0002269DB /* Sources */,
+				AC83EE2A2E76CFC0002269DB /* Frameworks */,
+				AC83EE2B2E76CFC0002269DB /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				AC83EE2F2E76CFC0002269DB /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				AC83EE302E76CFC0002269DB /* PomodoroTrackerUITests */,
+			);
+			name = PomodoroTrackerUITests;
+			packageProductDependencies = (
+			);
+			productName = PomodoroTrackerUITests;
+			productReference = AC83EE2D2E76CFC0002269DB /* PomodoroTrackerUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		AC83EE0B2E76CFBD002269DB /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1640;
+				LastUpgradeCheck = 1640;
+				TargetAttributes = {
+					AC83EE122E76CFBD002269DB = {
+						CreatedOnToolsVersion = 16.4;
+					};
+					AC83EE222E76CFC0002269DB = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = AC83EE122E76CFBD002269DB;
+					};
+					AC83EE2C2E76CFC0002269DB = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = AC83EE122E76CFBD002269DB;
+					};
+				};
+			};
+			buildConfigurationList = AC83EE0E2E76CFBD002269DB /* Build configuration list for PBXProject "PomodoroTracker" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = AC83EE0A2E76CFBD002269DB;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = AC83EE142E76CFBD002269DB /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				AC83EE122E76CFBD002269DB /* PomodoroTracker */,
+				AC83EE222E76CFC0002269DB /* PomodoroTrackerTests */,
+				AC83EE2C2E76CFC0002269DB /* PomodoroTrackerUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		AC83EE112E76CFBD002269DB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AC83EE212E76CFC0002269DB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AC83EE2B2E76CFC0002269DB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		AC83EE0F2E76CFBD002269DB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AC83EE1F2E76CFC0002269DB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AC83EE292E76CFC0002269DB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		AC83EE252E76CFC0002269DB /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = AC83EE122E76CFBD002269DB /* PomodoroTracker */;
+			targetProxy = AC83EE242E76CFC0002269DB /* PBXContainerItemProxy */;
+		};
+		AC83EE2F2E76CFC0002269DB /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = AC83EE122E76CFBD002269DB /* PomodoroTracker */;
+			targetProxy = AC83EE2E2E76CFC0002269DB /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		AC83EE352E76CFC0002269DB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.3;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		AC83EE362E76CFC0002269DB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.3;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		AC83EE382E76CFC0002269DB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = PomodoroTracker/PomodoroTracker.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Joshii.PomodoroTracker;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		AC83EE392E76CFC0002269DB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = PomodoroTracker/PomodoroTracker.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Joshii.PomodoroTracker;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		AC83EE3B2E76CFC0002269DB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Joshii.PomodoroTrackerTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PomodoroTracker.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/PomodoroTracker";
+			};
+			name = Debug;
+		};
+		AC83EE3C2E76CFC0002269DB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Joshii.PomodoroTrackerTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PomodoroTracker.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/PomodoroTracker";
+			};
+			name = Release;
+		};
+		AC83EE3E2E76CFC0002269DB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Joshii.PomodoroTrackerUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = PomodoroTracker;
+			};
+			name = Debug;
+		};
+		AC83EE3F2E76CFC0002269DB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Joshii.PomodoroTrackerUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = PomodoroTracker;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		AC83EE0E2E76CFBD002269DB /* Build configuration list for PBXProject "PomodoroTracker" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AC83EE352E76CFC0002269DB /* Debug */,
+				AC83EE362E76CFC0002269DB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AC83EE372E76CFC0002269DB /* Build configuration list for PBXNativeTarget "PomodoroTracker" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AC83EE382E76CFC0002269DB /* Debug */,
+				AC83EE392E76CFC0002269DB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AC83EE3A2E76CFC0002269DB /* Build configuration list for PBXNativeTarget "PomodoroTrackerTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AC83EE3B2E76CFC0002269DB /* Debug */,
+				AC83EE3C2E76CFC0002269DB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AC83EE3D2E76CFC0002269DB /* Build configuration list for PBXNativeTarget "PomodoroTrackerUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AC83EE3E2E76CFC0002269DB /* Debug */,
+				AC83EE3F2E76CFC0002269DB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = AC83EE0B2E76CFBD002269DB /* Project object */;
+}
